@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DATA OVERLOAD</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 进入按钮 -->
+  <div class="start-screen" id="startScreen">
+    <button id="enterButton">ENTER DATABASE</button>
+  </div>
+
+  <!-- 背景视频 -->
+  <video
+    class="bg-video"
+    id="bgVideo"
+    loop
+    playsinline>
+
+    <source src="background.mp4" type="video/mp4">
+
+  </video>
+
+  <!-- 代码雨 -->
+  <canvas id="matrix"></canvas>
+
+  <!-- 爆炸信息 -->
+  <div class="screen" id="screen"></div>
+
+  <!-- 故障闪屏 -->
+  <div class="glitch"></div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
